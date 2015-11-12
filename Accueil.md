@@ -19,7 +19,7 @@ Chaque page a une apparence de base, une vitesse de déplacement, une fréquence
 * gestion du son
 
 ## A faire
-* chaque map est générée à partir d'un fichier XML
+* chaque map est générée à partir d'un fichier JSON
 * affichage complet de la map (prenant en compte les 3 couches)
 * certains events sont factorisables car récurrents
 * implémenter les actions events manquantes
