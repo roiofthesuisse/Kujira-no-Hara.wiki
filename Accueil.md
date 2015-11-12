@@ -1,7 +1,7 @@
 Bienvenue sur le wiki du repositoire GitHub de Kujira no Hara !
 
 # Définitions
-La **fenêtre** possède un **écran**, qui est une image de 640px*480px.
+La **fenêtre** possède un **écran**, qui est une image de 640px fois 480px.
 La fenêtre confie la réactualisation de son écran à un **lecteur**.
 Le lecteur est soit un **lecteur de map**, soit un **lecteur de menu**.
 Un menu contient des **éléments de menu** (choix, images...), qui sont éventuellement sélectionnables.
