@@ -17,10 +17,12 @@ Chaque page a une apparence de base, une vitesse de déplacement, une fréquence
 * events : déclenchement et lecture des pages
 * animation et collision des events
 * gestion du son
+* chaque map est générée à partir d'un fichier JSON
+* les events génériques sont créés juste à partir de leur nom
 
 ## A faire
-* chaque map est générée à partir d'un fichier JSON
+* le tileset est construit à partir d'un fichier JSON
+* certains events non génériques sont générés à partir de leur description JSON (figurant dans la map)
 * affichage complet de la map (prenant en compte les 3 couches)
-* certains events sont factorisables car récurrents
 * implémenter les actions events manquantes
 * menu (objets, quêtes, carte, options...)
