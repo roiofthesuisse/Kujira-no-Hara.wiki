@@ -32,3 +32,4 @@ Chaque page a une apparence de base, une vitesse de déplacement, une fréquence
 * affichage complet de la map (prenant en compte les 3 couches)
 * implémenter les actions events manquantes
 * menu (objets, quêtes, carte, options...)
+* sauvegarde et chargement de partie
