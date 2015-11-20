@@ -1,5 +1,11 @@
 Bienvenue sur le wiki du repositoire GitHub de Kujira no Hara !
 
+# Motivations
+Ce projet Java a été fait pour voir à quel point on peut s'affranchir des défauts de la version RMXP :  
+* déplacement case par case => déplacement au pixel près
+* bodyboxes carrées de taille 32 pixels => bodyboxes rectangulaires de taille variable
+* lag => fluidité
+
 # Définitions
 La **fenêtre** possède un **écran**, qui est une image de 640px fois 480px.
 La fenêtre confie la réactualisation de son écran à un **lecteur**.
@@ -22,7 +28,7 @@ Chaque page a une apparence de base, une vitesse de déplacement, une fréquence
 
 ## A faire
 * le tileset est construit à partir d'un fichier JSON
-* certains events non génériques sont générés à partir de leur description JSON (figurant dans la map)
+* les events non génériques sont générés à partir de leur description JSON (figurant dans la map)
 * affichage complet de la map (prenant en compte les 3 couches)
 * implémenter les actions events manquantes
 * menu (objets, quêtes, carte, options...)
