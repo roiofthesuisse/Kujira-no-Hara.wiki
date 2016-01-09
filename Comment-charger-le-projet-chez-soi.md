@@ -27,3 +27,7 @@ File > Import > Git > Projet from Git
 Le projet se lance via la méthode main() de la classe Fenetre : 
 
 Kujira no Hara > src > main > Fenetre (clic droit) > run as > Java Application
+
+Pour actualiser le projet au fur et à mesure de son développement, faire : 
+
+Kujira no Hara (clic droit) > Team > Pull
