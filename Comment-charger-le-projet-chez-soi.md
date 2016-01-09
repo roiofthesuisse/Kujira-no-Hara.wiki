@@ -1,6 +1,8 @@
 ### Java
 Java est à la fois le langage dans lequel est écrit le projet, mais aussi la machine virtuelle qui va le lire.
+
 Je conseille Java 8 (même si une version plus ancienne fonctionnerait très bien aussi).
+
 [Télécharger le JDK 8 sur Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 ### Eclipse
