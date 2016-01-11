@@ -1,7 +1,7 @@
 Bienvenue sur le wiki du repositoire GitHub de Kujira no Hara !
 
 # Motivations
-Ce projet Java a été fait pour voir à quel point on peut s'affranchir des défauts de la version RMXP :  
+Ce projet Java a été lancé pour s'affranchir des défauts de la version RMXP :  
 * déplacement case par case => déplacement au pixel près
 * bodyboxes carrées de taille 32 pixels => bodyboxes rectangulaires de taille variable
 * lag => fluidité
