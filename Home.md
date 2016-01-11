@@ -5,6 +5,7 @@ Ce projet Java a été fait pour voir à quel point on peut s'affranchir des dé
 * déplacement case par case => déplacement au pixel près
 * bodyboxes carrées de taille 32 pixels => bodyboxes rectangulaires de taille variable
 * lag => fluidité
+* non-compatibilité Linux, Max (et futures versions de Windows ?) => portabilité Linux, Mac, futurs Windows
 
 # Définitions
 La **fenêtre** possède un **écran**, qui est une image de 640px fois 480px.
