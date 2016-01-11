@@ -19,7 +19,7 @@ Chaque page a une apparence de base, une vitesse de déplacement, une fréquence
 
 # Avancement
 ## Fait
-* affichage basique de la map (2 couches seulement)
+* affichage complet de la map (prenant en compte les 3 couches et les 5 altitudes)
 * events : déclenchement et lecture des pages
 * animation et collision des events
 * gestion du son
@@ -29,7 +29,7 @@ Chaque page a une apparence de base, une vitesse de déplacement, une fréquence
 * le tileset est construit à partir d'un fichier JSON
 
 ## A faire
-* affichage complet de la map (prenant en compte les 3 couches et les altitudes)
 * implémenter les actions events manquantes
 * menu (objets, quêtes, carte, options...)
 * sauvegarde et chargement de partie
+* brouillard
