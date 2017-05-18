@@ -14,3 +14,5 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
    - léger chevauchement
    - chevauchement majoritaire
    - inclusion totale de l'un dans l'autre
+* Taille de l'écran personnalisable
+* Résolution personnalisable (taille des carreaux) 
