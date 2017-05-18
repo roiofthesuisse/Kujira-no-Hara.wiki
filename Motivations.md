@@ -16,3 +16,4 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
    - inclusion totale de l'un dans l'autre
 * Taille de l'écran personnalisable
 * Taille des carreaux personnalisable
+* N'importe quelle condition peut servir de déclencheur à une page d'event
