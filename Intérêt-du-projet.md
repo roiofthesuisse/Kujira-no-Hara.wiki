@@ -10,8 +10,7 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 * Nouveau mode de fusion permettant de faire à la fois de l'addition et soustraction d'images
 * Défilement entre les maps
 * Plusieurs degrés de contact entre les events : 
-
-** contact latéral
-** léger chevauchement
-** chevauchement majoritaire
-** inclusion totale de l'un dans l'autre
+   - contact latéral
+   - léger chevauchement
+   - chevauchement majoritaire
+   - inclusion totale de l'un dans l'autre
