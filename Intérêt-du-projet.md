@@ -5,11 +5,12 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 * lag => fluidité
 * non-compatibilité Linux, Max (et futures versions de Windows ?) => portabilité Linux, Mac, futurs Windows
 
-# Autre avantages par rapport à RMXP
+# Autres avantages par rapport à RMXP
 * Le joueur n'a pas besoin d'installer la police du jeu
 * Nouveau mode de fusion permettant de faire à la fois de l'addition et soustraction d'images
 * Défilement entre les maps
 * Plusieurs degrés de contact entre les events : 
+
 ** contact latéral
 ** léger chevauchement
 ** chevauchement majoritaire
