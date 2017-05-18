@@ -1,0 +1,16 @@
+Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logiciel RMXP, tout en s'affranchissant de certaines limites :
+
+* déplacement case par case => déplacement au pixel près
+* bodyboxes carrées de taille 32 pixels => bodyboxes rectangulaires de taille variable
+* lag => fluidité
+* non-compatibilité Linux, Max (et futures versions de Windows ?) => portabilité Linux, Mac, futurs Windows
+
+# Autre avantages par rapport à RMXP
+* Le joueur n'a pas besoin d'installer la police du jeu
+* Nouveau mode de fusion permettant de faire à la fois de l'addition et soustraction d'images
+* Défilement entre les maps
+* Plusieurs degrés de contact entre les events : 
+** contact latéral
+** léger chevauchement
+** chevauchement majoritaire
+** inclusion totale de l'un dans l'autre
