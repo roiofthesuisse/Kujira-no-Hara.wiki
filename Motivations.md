@@ -6,6 +6,8 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 * non-compatibilité Linux, Max (et futures versions de Windows ?) => portabilité Linux, Mac, futurs Windows
 
 # Autres avantages par rapport à RMXP
+* Hitbox personnalisable pour les armes
+* Création simplifiée de menus personnalisés
 * Le joueur n'a pas besoin d'installer la police du jeu
 * Nouveaux modes de fusion pour ajouter et soustraire le négatif d'une image
 * Nouveau mode de fusion permettant de faire à la fois de l'addition et soustraction d'images
@@ -24,3 +26,5 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 * Mouvements des events les uns par rapport aux autres (avancer vers, fuir)
 * Events en mode "tapis" pour que les autres apparaissent au dessus
 * Activer l'interrupteur local d'un autre évènement
+* Events récurrents générés à partir d'un modèle unique (factorisation)
+* Invoquer sur la Map un event à partir d'un modèle
