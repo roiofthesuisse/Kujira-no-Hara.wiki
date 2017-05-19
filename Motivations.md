@@ -18,6 +18,9 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
    - léger chevauchement
    - chevauchement majoritaire
    - inclusion totale de l'un dans l'autre
+
+![Cas de contact](http://img110.xooimage.com/files/a/0/c/cas-de-contact-5249abb.png)
+
 * Taille de l'écran personnalisable
 * Taille des carreaux personnalisable
 * N'importe quelle condition peut servir de déclencheur à une page d'event
