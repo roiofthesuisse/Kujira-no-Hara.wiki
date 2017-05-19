@@ -7,6 +7,7 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 
 # Autres avantages par rapport à RMXP
 * Le joueur n'a pas besoin d'installer la police du jeu
+* Nouveaux modes de fusion pour ajouter et soustraire le négatif d'une image
 * Nouveau mode de fusion permettant de faire à la fois de l'addition et soustraction d'images
 * Défilement entre les maps
 * Plusieurs degrés de contact entre les events : 
@@ -17,3 +18,9 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 * Taille de l'écran personnalisable
 * Taille des carreaux personnalisable
 * N'importe quelle condition peut servir de déclencheur à une page d'event
+* Nombre illimité d'autotiles par tileset
+* Nombre illimité de cousinages entre autotiles
+* Concept d'adjacence pour gérer les téléportations multiples entre deux maps
+* Mouvements des events les uns par rapport aux autres (avancer vers, fuir)
+* Events en mode "tapis" pour que les autres apparaissent au dessus
+* Activer l'interrupteur local d'un autre évènement
