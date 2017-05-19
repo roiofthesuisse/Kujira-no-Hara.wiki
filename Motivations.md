@@ -14,12 +14,14 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 * Nouveau mode de fusion permettant de faire à la fois de l'addition et soustraction d'images
 * Défilement entre les maps
 * Plusieurs degrés de contact entre les events : 
-   - contact latéral
+   - léger contact latéral
+   - contact latéral majoritaire
+   - inclusion latérale
    - léger chevauchement
    - chevauchement majoritaire
    - inclusion totale de l'un dans l'autre
 
-![Cas de contact](http://img110.xooimage.com/files/a/0/c/cas-de-contact-5249abb.png)
+![Cas de contact](http://img110.xooimage.com/files/6/5/3/cas-de-contact-5249ae4.png)
 
 * Taille de l'écran personnalisable
 * Taille des carreaux personnalisable
