@@ -8,6 +8,7 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 # Autres avantages par rapport à RMXP
 * Hitbox personnalisable pour les armes
 * Création simplifiée de menus personnalisés
+* Hiérarchie entre les menus (aller dans un sous-menu, revenir au menu parent, aller vers un menu frère)
 * Le joueur n'a pas besoin d'installer la police du jeu
 * Nouveaux modes de fusion pour ajouter et soustraire le négatif d'une image
 * Nouveau mode de fusion permettant de faire à la fois de l'addition et soustraction d'images
@@ -28,3 +29,11 @@ Ce moteur a pour objectif de lire les jeux action-RPG réalisés avec le logicie
 * Activer l'interrupteur local d'un autre évènement
 * Events récurrents générés à partir d'un modèle unique (factorisation)
 * Invoquer sur la Map un event à partir d'un modèle
+* Contact avec un autre event repéré par son nom (au lieu de son numéro)
+* Autres events automatiquement figés en cas de boite message
+* Condition "ou" pour unir deux conditions
+* Variables textuelles pour faire des mots de passe
+* Condition sur la distance entre deux events
+* Gestion simplifiée des jeux multilingues
+* Sauter vers la case X;Y
+* Condition pour savoir si un mouvement est possible (sans forcément l'exécuter)
