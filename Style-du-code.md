@@ -4,3 +4,5 @@
 * Espaces autour des "if", "else", "for", "while", "try", "catch"...
 * Éviter les nombres magiques (nombres au delà de 2), utiliser de préférences des constantes.
 * Ne créer un accesseur/mutateur pour une variable que si cette méthode a vocation à faire autre chose qu'un simple accès/mutation.
+* Mettre les méthodes au bon endroit : si une méthode n'utilise qu'un objet distant, c'est peut-être qu'elle serait mieux dans la classe de cet objet.
+* Ne calculer une même information qu'une seule fois.
